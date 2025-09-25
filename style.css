@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-1{
+    width: 500px;
+    height: 80px;
+    background-color: #D8BFD8;
+    border-radius: 50px;
+    margin: auto;
+    margin-top: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    animation-name: cont;
+    animation-duration: 1s;
+
+
+
+}
+.box-1{
+background-color: #581845;
+width: 70px;
+height: 70px;
+border-radius: 50px;
+animation-name: sphere-1;
+animation-duration: 1s;
+  animation-iteration-count: infinite;
+
+
+}
+.box-2{
+  width: 70px;
+height: 70px;
+border-radius: 50px;
+background-color: #FF4500;  
+animation-name: sphere-2;
+animation-duration: 1s;
+  animation-iteration-count: infinite;
+
+}
+.box-3{
+width: 70px;
+height: 70px;
+border-radius: 50px;
+background-color: #DAA520;
+animation-name: sphere-3;
+animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+.box-4{
+width: 70px;
+height: 70px;
+border-radius: 50px;
+background-color: #ffe600;
+animation-duration: 1s;
+animation-name: sphere-4;
+  animation-iteration-count: infinite;
+}
+.box-5{
+width: 70px;
+height: 70px;
+border-radius: 50px;
+background-color: #F5DEB3;
+animation-duration: 1s;
+animation-name: sphere-5;
+  animation-iteration-count: infinite;
+}
+
+
+@keyframes sphere-1{
+ 0%{
+    width: 0px;
+    height: 0px;
+ }
+ 50%{
+    width: 50px;
+    height: 50px;
+ }
+ 100%{
+    height: 70px;
+    width: 70px;
+ }
+}
+@keyframes sphere-2{
+from{
+    margin-top: 40px;
+
+}
+to{
+    margin-top: 0px;
+background-color: #FF4500;  
+}
+}
+@keyframes sphere-3{
+    from{
+        width: 50px;
+           height: 50px;
+box-shadow: 0px 0px 100px 9px rgb(252, 181, 0);
+    }
+    to{
+        height: 70px;
+        width: 70px;
+        box-shadow: 0px 0px 0px -100px rgb(255, 183, 0);
+    }
+}
+@keyframes sphere-4{
+    from{
+        width: 70px;
+        height: 0px;
+    }
+    to{
+        width: 70px;
+        height: 70px;
+    }
+}
+@keyframes sphere-5{
+    from{
+        width: 85px;
+        height: 85px;
+        margin-bottom: 20px;
+    }
+    to{
+        width: 70px;
+        height: 70px;
+        margin-bottom: 0px;
+    }
+}
